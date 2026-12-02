@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Bellefair&family=Josefin+Sans:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Josefin Sans", sans-serif;
+  --font-heading: "Bellefair", Georgia, serif;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Bellefair", Georgia, serif;
+}
